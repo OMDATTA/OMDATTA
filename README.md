@@ -1,4 +1,4 @@
-<img src="assets/kunal.svg" width="100%" alt="Kunal Datta · Applied machine learning, NLP and web development" />
+<img src="assets/profile-banner.svg" width="100%" alt="Kunal Datta · AI, data and building · Learn, build, grow" />
 
 I'm **Kunal Datta**, an M.Tech student in Computer Science and Artificial Intelligence. I train models in Python and build web apps where people can change an input, inspect a prediction and see what the model missed.
 
