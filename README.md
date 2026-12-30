@@ -1,38 +1,51 @@
-<img src="assets/profile-banner.svg" width="100%" alt="Kunal Datta · Machine learning, natural language processing and IoT" />
+<img src="assets/kunal.svg" width="100%" alt="Kunal Datta · Applied machine learning, NLP and web development" />
 
-I'm **Kunal Datta**, an M.Tech student in Computer Science and Artificial Intelligence. I study how small changes in sensor readings or wording can alter a model’s predictions.
+I'm **Kunal Datta**, an M.Tech student in Computer Science and Artificial Intelligence. I train models in Python and build web apps where people can change an input, inspect a prediction and see what the model missed.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/kunal-datta-19bb91313/) · [Listen to the hive](https://queen-cell-advisor.vercel.app/) · [Browse my code](https://github.com/OMDATTA?tab=repositories)
+I'm interested in **machine learning, NLP and data science internships**.
 
-<img src="assets/hex-diamond-divider.svg" width="100%" alt="" />
-
-### When should a beekeeper move a queen cell?
-
-I built the [Queen Cell Timing Advisor](https://github.com/OMDATTA/queen-cell-advisor) to test whether a forecast could help a beekeeper choose a suitable time. I replayed **3,183 decisions** using historical sensor readings from one hive.
-
-<img src="assets/hive-results.svg" width="100%" alt="Without a forecast, 72 incorrect move calls and 92% of decisions advising a move. With the advisor, 34 incorrect calls and 70.2% advising a move." />
-
-Incorrect move recommendations fell from **72 to 34**. The advisor also recommended moving less often, in **70.2%** of cases compared with **92%** without a forecast. The study measured hive conditions, so it can’t tell us whether more queens survived.
+[Connect on LinkedIn](https://www.linkedin.com/in/kunal-datta-19bb91313/) · [Try ToneLens](https://tonelens-rkpq.vercel.app/#analyzer) · [Browse my repositories](https://github.com/OMDATTA?tab=repositories)
 
 <img src="assets/hex-diamond-divider.svg" width="100%" alt="" />
 
-### Same story, different score
+### What I build
 
-In [**ContextLedger**](https://github.com/OMDATTA/ContextLedger), I took a fictional report about a $48 million water project and changed only the capitalisation.
+**Machine learning & data science** · Python, pandas, NumPy, scikit-learn  
+I compare models against simple baselines, measure errors across groups and check how well scores transfer to new datasets.
 
-> **0.06% → 99.96%** when I switched the report to uppercase.
+**Natural language processing** · Text classification, semantic matching, explainability  
+I build tools that show which words influenced a prediction and which passages support a match.
 
-The budget, vote and timeline stayed the same. The score measures resemblance to articles from flagged sources. It can’t verify the facts. I built the **Stability** view so anyone can repeat the test with their own article.
+**Web applications & APIs** · React, TypeScript, FastAPI, Node.js  
+I turn experiments into interactive demos and test the browser and API workflows with Playwright and GitHub Actions.
 
-### Four more projects to explore
+### Try one of my experiments
 
-| Project | Try this |
+> “Amazing, another meeting that could have been an email.”
+
+I built [**ToneLens**](https://github.com/OMDATTA/tone_lens) to explore how a sentence can sound positive and sarcastic at the same time. [Open the analyzer](https://tonelens-rkpq.vercel.app/#analyzer) and remove **Amazing**.
+
+| Model score | Original | Without “Amazing” |
+| --- | ---: | ---: |
+| Positive sentiment | 93.5% | 16.7% |
+| Sarcasm | 62.5% | 73.1% |
+
+One word pushed the two scores in opposite directions. That’s why I show both predictions separately.
+
+<details>
+<summary><strong>How I tested the models on 14,209 food reviews</strong></summary>
+
+I compared a sentiment model trained on social posts with one specialised for food reviews. On the same reviews, macro F1 rose from **0.474 to 0.624** with the specialist. [Explore the evaluation](https://tonelens-rkpq.vercel.app/#model-report).
+
+</details>
+
+### More of my work
+
+| Project | Engineering question |
 | --- | --- |
-| [**ToneLens**](https://github.com/OMDATTA/tone_lens) | Type “Amazing, another delay.” Compare the [sentiment and sarcasm scores](https://tonelens-rkpq.vercel.app/). |
-| [**AquaGuard**](https://github.com/OMDATTA/aquaguard) | [Compare two flow meters](https://aquaguard-ai-og3u.vercel.app/) and check whether pH or turbidity changed at the same time. |
-| [**GradeWise**](https://github.com/OMDATTA/gradewise) | [Check the baseline](https://studentperformanceprediction-one.vercel.app/#/models). When does a forecast beat the student’s last grade? |
-| [**Shortlist**](https://github.com/OMDATTA/shortlist) | Pick a job requirement and see which sentence in a résumé supports it. |
+| [**GradeWise**](https://github.com/OMDATTA/gradewise) | Can a random forest beat the last recorded grade? [Compare the errors](https://studentperformanceprediction-one.vercel.app/#/models) across 25 folds. |
+| [**AquaGuard**](https://github.com/OMDATTA/aquaguard) | Which leaks can two flow meters miss? [Move a simulated leak](https://aquaguard-ai-og3u.vercel.app/) upstream of the inlet. |
+| [**ContextLedger**](https://github.com/OMDATTA/ContextLedger) | Can capitalisation alone flip a news classifier’s prediction? I built a stability test that keeps the story’s facts fixed. |
+| [**Shortlist**](https://github.com/OMDATTA/shortlist) | Which sentence in a résumé supports a job requirement? I made each match traceable to the original text. |
 
-**Modelling** · Python, pandas, NumPy, scikit-learn  
-**Applications** · React, TypeScript, FastAPI  
-**Sensors** · ESP32, MQTT, Wokwi
+**Ongoing research** · I'm exploring [queen-cell timing](https://github.com/OMDATTA/queen-cell-advisor) using hive sensor data. I also work with ESP32, MQTT and Wokwi for IoT prototypes.
